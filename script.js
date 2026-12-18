@@ -1,154 +1,181 @@
 const dishes = [
   {
     name: "BBQ Strips",
+    category: "strips",
     image: "Bbq Strips.webp",
     description: "BBQ Strips marinated in tangy sauce and grilled to perfection.",
   },
   {
     name: "BBQ Wings",
+    category: "wings",
     image: "Bbq Wings.webp",
     description:
       "Succulent BBQ wings coated in a smoky, tangy sauce, grilled to perfection and served with a hint of spice.",
   },
   {
     name: "Cheese Zinger Chicken Burger",
+    category: "burgers",
     image: "Cheese Zinger Chicken Burger.webp",
     description:
       "Crunchy zinger chicken fillet topped with melted cheese, fresh veggies, and zesty mayo, all packed into a soft bun.",
   },
   {
     name: "Classic Veg Wrap",
+    category: "wraps",
     image: "Classic Veg Wrap.webp",
     description:
       "A soft tortilla wrap filled with crispy veggies, fresh lettuce, tangy mayo, and a hint of spice for a classic flavor.",
   },
   {
     name: "Classy Veg Burger",
+    category: "burgers",
     image: "Classy Veg Burger.webp",
     description:
       "A delightful veg patty topped with fresh lettuce, tomatoes, and creamy mayo, all inside a perfectly toasted bun for a classic veggie experience.",
   },
   {
     name: "Crispy Chicken n Cheese Wrap",
+    category: "wraps",
     image: "Crispy Chicken n Cheese Wrap.webp",
     description:
       "A flavorful wrap loaded with crispy fried chicken, melted cheese, and a zesty sauce, wrapped in a soft tortilla for the perfect crunch and creaminess in every bite",
   },
   {
     name: "Double Dynamite Chicken Burger",
+    category: "burgers",
     image: "Double Dynamite Chicken Burger.webp",
     description:
       "The Double Dynamite Chicken Burger features two crispy chicken patties, fiery dynamite sauce, fresh veggies, and melted cheese for an explosive taste sensation.",
   },
   {
     name: "Dynamite Chicken Burger",
+    category: "burgers",
     image: "Dynamite Chicken Burger.webp",
     description:
       "The Dynamite Chicken Burger brings a bold kick with a crispy chicken patty, topped with spicy dynamite sauce, fresh lettuce, and creamy cheese.",
   },
   {
     name: "Falafel Wrap",
+    category: "wraps",
     image: "Falafel Wrap.webp",
     description:
       "The Falafel Wrap features crispy falafel balls, fresh vegetables, and a zesty tahini sauce, all wrapped in a warm pita for a delightful vegetarian treat.",
   },
   {
     name: "French Fries",
+    category: "sides",
     image: "French Fries.webp",
     description:
       "Enjoy our golden French Fries, perfectly crispy on the outside and fluffy on the inside, served with your choice of dipping sauce for the ultimate comfort snack",
   },
   {
     name: "Ice Tea",
+    category: "drinks",
     image: "Ice Tea.webp",
     description:
       "Quench your thirst with our refreshing Ice Tea, brewed to perfection and served chilled with a hint of citrus for a revitalizing taste.",
   },
   {
     name: "Loaded Corn Dog",
+    category: "hot-dogs",
     image: "Loaded Corn Dog.webp",
     description:
       "Savor our Loaded Corn Dog, a deliciously crispy hot dog wrapped in golden batter and topped with zesty sauces and flavorful toppings for an irresistible bite!",
   },
   {
     name: "Loaded Fries With Chicken Large",
+    category: "sides",
     image: "Loaded Fries With Chicken Large.webp",
     description:
       "Indulge in our Loaded Fries with Chicken Large, featuring crispy fries piled high with juicy chicken, melted cheese, and savory toppings for a hearty and satisfying treat!",
   },
   {
     name: "Loaded Hot Dog",
+    category: "hot-dogs",
     image: "Loaded Hot Dog.webp",
     description: "Loaded Hot Dog topped with spicy sauces, jalapeños, and melted cheese",
   },
   {
     name: "Loaded Nachos",
+    category: "sides",
     image: "Loaded Nachos with Chicken.webp",
     description: "Loaded Nachos topped with melted cheese, jalapeños, and savory toppings.",
   },
   {
     name: "Loaded Zinger Chicken Burger",
+    category: "burgers",
     image: "Loaded Zinger Chicken Burger.webp",
     description:
       "Loaded Zinger Chicken Burger featuring crispy chicken, zesty sauce, and fresh toppings.",
   },
   {
     name: "Original Strips",
+    category: "strips",
     image: "Original Strips.webp",
     description: "Original Strips, perfectly seasoned for a classic, savory crunch.",
   },
   {
     name: "Original Wings",
+    category: "wings",
     image: "Original Wings.webp",
     description: "Original Wings, tossed in a tangy sauce for a timeless flavor.",
   },
   {
     name: "Peppy Paneer Burger",
+    category: "burgers",
     image: "Peppy Paneer Burger.webp",
     description: "Peppy Paneer Burger, featuring spiced paneer and zesty sauces for a flavorful kick.",
   },
   {
     name: "Piri Piri Fries",
+    category: "sides",
     image: "Piri Piri Fries.webp",
     description: "Piri Piri Fries, tossed in spicy Piri Piri seasoning for a bold flavor.",
   },
   {
     name: "Piri Piri Strips",
+    category: "strips",
     image: "Piri Piri Strips.webp",
     description:
       "Piri Piri Strips, marinated chicken strips grilled to perfection with a zesty Piri Piri kick",
   },
   {
     name: "Piri Piri Wings",
+    category: "wings",
     image: "Piri Piri Wings.webp",
     description:
       "Piri Piri Wings, crispy chicken wings tossed in a spicy Piri Piri sauce for a bold flavor.",
   },
   {
     name: "Sausage and Cheese Wrap",
+    category: "wraps",
     image: "Sausage and Cheese Wrap.webp",
     description:
       "Sausage and Cheese Wrap, a hearty combination of savory sausage and melted cheese, all wrapped in a soft tortilla.",
   },
   {
     name: "Strips in Hot Sauce",
+    category: "strips",
     image: "Strips in Hot Sauce.webp",
     description:
       "Strips in Hot Sauce, featuring tender chicken strips coated in a spicy, tangy sauce for an extra kick!",
   },
   {
     name: "Supreme Crunch Chicken Wrap",
+    category: "wraps",
     image: "Supreme Crunch Chicken Wrap.webp",
     description:
       "Supreme Crunch Chicken Wrap, featuring crispy chicken and fresh veggies, all wrapped in a soft tortilla for a satisfying bite.",
   },
   {
     name: "Wings in Hot Sauce",
+    category: "wings",
     image: "Wings in Hot Sauce.webp",
     description: "Wings in Hot Sauce, coated in a fiery blend of spices for a bold and tangy kick.",
   },
   {
     name: "Zinger Chicken Burger",
+    category: "burgers",
     image: "Zinger Chicken Burger.webp",
     description:
       "Zinger Chicken Burger, featuring a spicy, crispy chicken fillet topped with fresh lettuce and zesty sauce, served on a soft bun.",
@@ -168,6 +195,7 @@ function renderMenu() {
   dishes.forEach((dish, index) => {
     const card = document.createElement("article");
     card.className = "dish-card";
+    card.dataset.category = dish.category;
     card.tabIndex = 0;
     card.setAttribute("aria-describedby", `dish-tip-${index}`);
 
@@ -299,6 +327,19 @@ function prefersReducedMotion() {
 
 renderMenu();
 setupTooltips();
+
+document.querySelectorAll("[data-category][aria-pressed]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const selected = button.dataset.category;
+    document.querySelectorAll("[data-category][aria-pressed]").forEach((filter) => {
+      filter.setAttribute("aria-pressed", String(filter === button));
+    });
+    menuGrid.querySelectorAll(".dish-card").forEach((card) => {
+      card.hidden = selected !== "all" && card.dataset.category !== selected;
+      card.classList.remove("is-open");
+    });
+  });
+});
 
 if ("scrollRestoration" in history) {
   history.scrollRestoration = "manual";

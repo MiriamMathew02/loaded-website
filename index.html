@@ -161,6 +161,16 @@
 
       <section id="menu" class="menu-section">
         <h1 class="display">Menu</h1>
+        <div class="menu-filters" role="group" aria-label="Filter menu by category">
+          <button type="button" data-category="all" aria-pressed="true">All</button>
+          <button type="button" data-category="burgers" aria-pressed="false">Burgers</button>
+          <button type="button" data-category="wraps" aria-pressed="false">Wraps</button>
+          <button type="button" data-category="wings" aria-pressed="false">Wings</button>
+          <button type="button" data-category="strips" aria-pressed="false">Strips</button>
+          <button type="button" data-category="sides" aria-pressed="false">Sides</button>
+          <button type="button" data-category="hot-dogs" aria-pressed="false">Hot Dogs</button>
+          <button type="button" data-category="drinks" aria-pressed="false">Drinks</button>
+        </div>
         <div id="menu-grid" class="menu-grid"></div>
       </section>
 
@@ -196,15 +206,17 @@
 
     <footer id="contact" class="site-footer">
       <img src="assets/LOADED%20Logo%20final.webp" alt="Loaded" />
-      <p class="socials">INSTAGRAM.FACEBOOK.TWITTER</p>
-      <p>For any query contact: +91 9846149709 | loaded.qsr@gmail.com</p>
-      <p>
-        Wellington:+91 9846149709 || Maradu:+91 7907043141 || Kakkanad:+91
-        9037690205 || Kaloor: +91 9633590205 || Kurvankonnam: +91 8590660960
-      </p>
-      <p>
-        For Franchise Enquiries Contact +91 8113062903 | loaded.qsr@gmail.com
-      </p>
+      <div class="footer-columns">
+        <section><h2>Contact</h2><p>General enquiries<br /><a href="tel:+919846149709">+91 98461 49709</a><br /><a href="mailto:loaded.qsr@gmail.com">loaded.qsr@gmail.com</a></p><p>Franchise enquiries<br /><a href="tel:+918113062903">+91 81130 62903</a></p></section>
+        <section><h2>Branches</h2><ul>
+          <li>Wellington Island: <a href="tel:+919846149709">+91 98461 49709</a></li>
+          <li>Maradu: <a href="tel:+917907043141">+91 79070 43141</a></li>
+          <li>Kakkanad: <a href="tel:+919037690205">+91 90376 90205</a></li>
+          <li>Kaloor: <a href="tel:+919633590205">+91 96335 90205</a></li>
+          <li>Trivandrum: <a href="tel:+918590660960">+91 85906 60960</a></li>
+        </ul></section>
+        <section><h2>Follow us</h2><p>Instagram · Facebook · Twitter</p><p><a href="https://wa.me/+919846149709" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a></p></section>
+      </div>
       <p class="copyright">&copy; loaded.co.in All Rights Reserved</p>
     </footer>
 
