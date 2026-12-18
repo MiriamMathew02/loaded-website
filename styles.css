@@ -318,6 +318,8 @@ body.header-hidden .site-header {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 52px 28px;
+  max-width: 940px;
+  margin: 0 auto;
 }
 
 .branch-ticket {
@@ -376,8 +378,8 @@ body.header-hidden .site-header {
   display: flex;
   justify-content: center;
   align-items: end;
-  min-height: 78px;
-  padding: 25px 8px 9px;
+  min-height: 72px;
+  padding: 24px 8px 8px;
   background: var(--ticket-color);
   color: #fff;
   font-family: var(--display);
@@ -406,7 +408,7 @@ body.header-hidden .site-header {
   display: flex;
   flex: 1;
   flex-direction: column;
-  padding: 16px 16px 14px;
+  padding: 14px 14px 12px;
   font-family: var(--body);
   font-size: 0.88rem;
   line-height: 1.3;
