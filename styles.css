@@ -515,7 +515,49 @@ body.header-hidden .site-header {
   outline-offset: 3px;
 }
 
-.dish-card[hidden] { display: none; }
+.dish-card[hidden],
+.menu-category-heading[hidden] { display: none; }
+
+.menu-category-heading {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  color: var(--yellow);
+  font-family: var(--body);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.menu-category-heading::after {
+  content: "";
+  height: 2px;
+  background: var(--yellow);
+  flex: 1;
+}
+
+.menu-category-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 165px;
+  padding: 6px 14px;
+  background: var(--bg-deep);
+  border: 2px solid var(--red);
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 2px var(--ink);
+  line-height: 1.2;
+}
+
+.menu-category-label svg {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+}
 
 .dish-card {
   position: relative;
