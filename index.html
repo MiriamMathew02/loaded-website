@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta
+      name="description"
+      content="Loaded — bold, affordable fast food in Kochi and Trivandrum. Burgers, loaded fries, wings, wraps, and more."
+    />
+    <title>Loaded</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="assets/hero-fries.webp" />
+    <link rel="preload" as="image" href="assets/LoAded!.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="navbar" aria-label="Primary">
+        <a class="logo" href="#home">
+          <img src="assets/LOADED%20Logo%20final.webp" alt="Loaded" />
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open menu"
+        >
+          <img src="assets/mdi_hamburger-open.png" alt="" />
+        </button>
+
+        <div id="primary-nav" class="nav-panel">
+          <button class="nav-close" type="button" aria-label="Close menu">
+            <img src="assets/close.svg" alt="" />
+          </button>
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero">
+        <div class="hero-titles">
+          <img class="lets-get" src="assets/letsget.svg" alt="Let's Get" width="548" height="70" />
+          <div class="neon-sign">
+            <img
+              class="loaded-wordmark"
+              src="assets/LoAded!.svg"
+              alt="Loaded!"
+              width="670"
+              height="89"
+            />
+          </div>
+        </div>
+
+        <div class="hero-trio">
+          <article class="value-card">
+            <h2>
+              <span class="stars" aria-hidden="true">☆ ☆ ☆</span>
+              Quality Ingredients
+            </h2>
+            <p>
+              We take pride in the fact that only quality ingredients from reputed
+              and authorized sources enter our kitchen, ensuring that we can pack
+              every bite with an assurance of flavor, quality and safety.
+            </p>
+          </article>
+
+          <img
+            class="hero-art"
+            src="assets/hero-fries.webp"
+            alt="Loaded fries, burgers, and drinks stacked together"
+            width="900"
+            height="1350"
+          />
+
+          <article class="value-card">
+            <h2>
+              <span class="stars" aria-hidden="true">☆ ☆ ☆</span>
+              Unbeatable Prices
+            </h2>
+            <p>
+              Affordability is one of the corner-stones and core values of our
+              business. Meals from our restaurants are safe, tasty and light on
+              the pocket. Eating out at our restaurants always results in bringing
+              people closer together, whether friends or family, without becoming
+              a burdensome expense.
+            </p>
+          </article>
+        </div>
+
+        <div class="ticker locations-ticker" data-ticker aria-label="Outlets">
+          <div class="ticker-track">
+            <div class="ticker-group">
+              <a href="https://maps.app.goo.gl/ug2YKM8FKThCtJsq5" target="_blank" rel="noopener noreferrer">
+                <img src="assets/map.svg" alt="" /> Kakkanad
+              </a>
+              <a href="https://maps.app.goo.gl/ypSz5Wr5V3sjG9gC8" target="_blank" rel="noopener noreferrer">
+                <img src="assets/map.svg" alt="" /> Wellington Island
+              </a>
+              <a href="https://maps.app.goo.gl/F6Woj3z195Nwj5Qo9" target="_blank" rel="noopener noreferrer">
+                <img src="assets/map.svg" alt="" /> Kaloor
+              </a>
+              <a href="https://maps.app.goo.gl/ayehUY524joGNxmNA" target="_blank" rel="noopener noreferrer">
+                <img src="assets/map.svg" alt="" /> Maradu
+              </a>
+              <a href="https://maps.app.goo.gl/yxV7r94xK6nmVzu26" target="_blank" rel="noopener noreferrer">
+                <img src="assets/map.svg" alt="" /> Trivandrum
+              </a>
+              <span class="coming-item">
+                <img src="assets/map.svg" alt="" /> Calicut
+                <span class="coming-sticker">Coming Soon</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="menu-section">
+        <h1 class="display">Menu</h1>
+        <div id="menu-grid" class="menu-grid"></div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="about-card">
+          <div class="about-copy">
+            <h2 class="display">Loaded with Love!</h2>
+            <p>
+              Loaded was started as a mother’s wish to provide the food her son
+              loved in a safe and affordable manner without any compromises on
+              quality. We pack a promise of flavor, quality and a mother’s care with
+              every order. We also pride ourselves on having something for everyone,
+              Whether you’re craving crispy loaded fries, juicy burgers, or
+              finger-licking wings, we’ve got it all. Our menu is bursting with
+              variety, from BBQ salads and loaded nachos to corndogs, hotdogs, and
+              more.
+            </p>
+            <p class="menu-cta">
+              So come join us and get Loaded – with great food and good vibes!
+            </p>
+          </div>
+          <div class="about-art">
+            <img
+              src="assets/about-love.webp"
+              alt="A Loaded fries cup dripping with cheese sauce"
+              width="911"
+              height="911"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <img src="assets/LOADED%20Logo%20final.webp" alt="Loaded" />
+      <p class="socials">INSTAGRAM.FACEBOOK.TWITTER</p>
+      <p>For any query contact: +91 9846149709 | loaded.qsr@gmail.com</p>
+      <p>
+        Wellington:+91 9846149709 || Maradu:+91 7907043141 || Kakkanad:+91
+        9037690205 || Kaloor: +91 9633590205 || Kurvankonnam: +91 8590660960
+      </p>
+      <p>
+        For Franchise Enquiries Contact +91 8113062903 | loaded.qsr@gmail.com
+      </p>
+      <p class="copyright">&copy; loaded.co.in All Rights Reserved</p>
+    </footer>
+
+    <a
+      class="whatsapp"
+      href="https://wa.me/+919846149709"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+    >
+      <img src="assets/icons8-whatsapp.svg" alt="" />
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
