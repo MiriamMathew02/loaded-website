@@ -247,6 +247,7 @@ function scrollBehavior(instant) {
 
 function goToSection(id, instant) {
   setNav(false);
+  if (id && id !== "home" && !document.getElementById(id)) return;
 
   if (!id || id === "home") {
     waitingToLeaveTop = false;
@@ -277,7 +278,6 @@ navLinks.forEach((link) => {
     event.preventDefault();
     const id = href.slice(1);
     goToSection(id);
-    history.pushState(null, "", href);
   });
 });
 
@@ -288,11 +288,6 @@ window.addEventListener("scroll", () => {
   }
   if (window.scrollY <= TOP_SHOW_NAV) setHeaderHidden(false);
 }, { passive: true });
-
-window.addEventListener("popstate", () => {
-  const id = (location.hash || "#home").slice(1);
-  goToSection(id);
-});
 
 window.addEventListener("keydown", (event) => {
   if (event.key === "Escape") setNav(false);
@@ -309,8 +304,8 @@ if ("scrollRestoration" in history) {
   history.scrollRestoration = "manual";
 }
 
-if (location.hash && location.hash !== "#home") {
-  const id = location.hash.slice(1);
-  goToSection(id, true);
-  window.addEventListener("load", () => goToSection(id, true), { once: true });
+if (location.hash) {
+  history.replaceState(null, "", location.pathname + location.search);
 }
+goToSection("home", true);
+window.addEventListener("load", () => goToSection("home", true), { once: true });
