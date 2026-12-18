@@ -302,84 +302,8 @@ function prefersReducedMotion() {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-function setupTickers() {
-  const LOOP_SECONDS = 28;
-
-  document.querySelectorAll("[data-ticker]").forEach((root) => {
-    const track = root.querySelector(".ticker-track");
-    const group = track && track.querySelector(".ticker-group");
-    if (!group) return;
-
-    const syncClone = () => {
-      const clone = track.querySelector('.ticker-group[aria-hidden="true"]');
-      if (clone) {
-        clone.style.minWidth = group.style.minWidth;
-        clone.style.justifyContent = group.style.justifyContent;
-      }
-      return clone;
-    };
-
-    const layout = () => {
-      group.style.minWidth = "";
-      group.style.justifyContent = "";
-
-      if (prefersReducedMotion()) {
-        const clone = track.querySelector('.ticker-group[aria-hidden="true"]');
-        if (clone) clone.remove();
-        return 0;
-      }
-
-      if (group.scrollWidth < root.clientWidth) {
-        group.style.minWidth = root.clientWidth + "px";
-        group.style.justifyContent = "space-evenly";
-      }
-
-      let clone = syncClone();
-      if (!clone) {
-        clone = group.cloneNode(true);
-        clone.setAttribute("aria-hidden", "true");
-        clone.querySelectorAll("a").forEach((link) => {
-          link.setAttribute("tabindex", "-1");
-        });
-        track.appendChild(clone);
-      }
-      return group.offsetWidth;
-    };
-
-    let offset = 0;
-    let last = performance.now();
-    let width = layout();
-
-    const step = (now) => {
-      const dt = Math.min(0.05, (now - last) / 1000);
-      last = now;
-      if (width > 0 && !prefersReducedMotion()) {
-        offset += (width / LOOP_SECONDS) * dt;
-        if (offset >= width) offset -= width;
-        root.scrollLeft = offset;
-      }
-      requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-
-    let resizeTimer;
-    const onResize = () => {
-      clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(() => {
-        width = layout();
-        if (width > 0) offset = offset % width;
-      }, 120);
-    };
-    window.addEventListener("resize", onResize);
-    if (typeof ResizeObserver === "function") {
-      new ResizeObserver(onResize).observe(root);
-    }
-  });
-}
-
 renderMenu();
 setupTooltips();
-setupTickers();
 
 if ("scrollRestoration" in history) {
   history.scrollRestoration = "manual";
