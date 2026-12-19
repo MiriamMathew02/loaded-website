@@ -52,6 +52,12 @@ a {
   color: inherit;
 }
 
+@media (hover: none) {
+  a, button, .dish-card {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
 .skip-link {
   position: absolute;
   left: 12px;
@@ -948,13 +954,6 @@ body.header-hidden .site-header {
   .hero-art { grid-column: auto; }
 
   .value-card { max-width: 360px; }
-
-  .menu-grid {
-    grid-template-columns: 1fr;
-    max-width: 280px;
-    margin: 0 auto;
-    width: 100%;
-  }
 
   .logo img {
     width: 132px;
