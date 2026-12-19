@@ -228,6 +228,8 @@ function renderMenu() {
     card.className = "dish-card";
     card.dataset.category = dish.category;
     card.tabIndex = 0;
+    card.setAttribute("role", "button");
+    card.setAttribute("aria-haspopup", "dialog");
     card.setAttribute("aria-describedby", `dish-tip-${index}`);
 
     const photo = document.createElement("div");
@@ -270,24 +272,45 @@ function setNav(open) {
   navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
 }
 
-function isTouchUi() {
-  return window.matchMedia("(hover: none)").matches;
-}
-
 function setupTooltips() {
   const cards = menuGrid.querySelectorAll(".dish-card");
+  const dialog = document.querySelector(".dish-dialog");
+  const dialogTitle = document.getElementById("dish-dialog-title");
+  const dialogDescription = document.getElementById("dish-dialog-description");
+  const closeButton = dialog.querySelector(".dish-dialog-close");
+  let activeCard = null;
+
+  function openDetails(card) {
+    activeCard = card;
+    dialogTitle.textContent = card.querySelector(".dish-name").textContent;
+    dialogDescription.textContent = card.querySelector(".dish-tooltip").textContent;
+    dialog.showModal();
+    closeButton.focus();
+  }
+
+  closeButton.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener("close", () => {
+    if (activeCard && activeCard.isConnected && !activeCard.hidden) {
+      activeCard.focus({ preventScroll: true });
+    }
+    activeCard = null;
+  });
 
   cards.forEach((card) => {
     card.addEventListener("click", (event) => {
-      if (!isTouchUi()) return;
       event.stopPropagation();
-      const alreadyOpen = card.classList.contains("is-open");
-      cards.forEach((other) => other.classList.remove("is-open"));
-      if (!alreadyOpen) card.classList.add("is-open");
+      openDetails(card);
     });
 
     card.addEventListener("keydown", (event) => {
       if (event.key === "Escape") card.classList.remove("is-open");
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openDetails(card);
+      }
     });
   });
 
