@@ -185,7 +185,7 @@ const dishes = [
 const menuGrid = document.getElementById("menu-grid");
 const navToggle = document.querySelector(".menu-toggle");
 const navClose = document.querySelector(".nav-close");
-const navLinks = document.querySelectorAll('.navbar a[href^="#"]');
+const navLinks = document.querySelectorAll('.navbar a[href^="#"], .hero-cta[href^="#"]');
 const TOP_SHOW_NAV = 12;
 let waitingToLeaveTop = false;
 
